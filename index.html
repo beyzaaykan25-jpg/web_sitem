@@ -1,0 +1,145 @@
+
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Benim Web Sayfam</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <button>Bana Ulaş</button>
+  <h1>Merhaba, ben Beyza!</h1>
+  <img src="ben.jpg" alt="Benim Fotoğrafım" width="200">
+  <p>Bu web sayfası sizlerin faydalanması için üretildi </p>
+</body>
+</html>
+<h2>Hakkımda</h2>
+<p>Bu benim web sayfam sizin için ürettim  😊!</p>
+<button>Bana Ulaş</button>
+<a href="https://github.com/kullaniciadim" target="_blank">GitHub</a>
+<a href="mailto:beyza@example.com">
+  <button>Bana Ulaş</button>
+</a>
+<nav>
+  <ul>
+    <li><a href="#ana">Ana Sayfa</a></li>
+    <li><a href="#hakkimda">Hakkımda</a></li>
+    
+  </ul>
+</nav>
+<header class="hero">
+  <h1>Hoş Geldin!</h1>
+  <p>Benim kişisel web siteme göz at.</p>
+</header>
+
+<h2 id="ana">Ana Sayfa</h2>
+<p>Bu web sayfasına göz at !</p>
+
+<h2 id="hakkimda">Hakkımda</h2>
+<p>bu benim bir kaç web sayfamdan biri sende bize katıl :)</p>
+
+<h2 id="iletisim">İletişim</h2>
+<p>Bana ulaşmak için butona tıklayabilirsin!</p>
+
+<div class="slider">
+  <img src="1.jpg" alt="Slayt 1">
+  <img src="2.jpg" alt="Slayt 2">
+  <img src="3.jpg" alt="Slayt 3">
+</div>
+<script>
+  let slides = document.querySelectorAll('.slider img');
+  let index = 0;
+
+  function showSlide() {
+    slides.forEach(slide => slide.classList.remove('active'));
+    slides[index].classList.add('active');
+    index = (index + 1) % slides.length;
+  }
+
+  showSlide();
+  setInterval(showSlide, 3000); // 3 saniyede bir geçiş
+</script>
+
+ 
+</section>
+<footer>
+  <p>&copy; 2025 Tüm Hakları Saklıdır | Beyza'nın Web Sitesi</p>
+</footer>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<footer>
+  <p>&copy; 2025 Tüm Hakları Saklıdır | Beyza'nın Web Sitesi</p>
+</footer>
+<footer>
+  <p>&copy; 2025 Beyza'nın Web Sitesi</p>
+  <div class="sosyal">
+    <a href="#"><img src="facebook.png" alt="Facebook" /></a>
+    <a href="#"><img src="instagram.png" alt="Instagram" /></a>
+  </div>
+</footer>
+<section id="iletisim">
+  <h2>İletişim</h2>
+  <form>
+    <input type="text" placeholder="Adınız" required>
+    <input type="email" placeholder="E-posta" required>
+    <textarea placeholder="Mesajınız" required></textarea>
+    <button type="submit">Gönder</button>
+  </form>
+</section>
+<section id="hizmetler">
+  <h2>Hizmetlerim</h2>
+  <div class="hizmet-kutulari">
+   <button class="detay-btn" onclick="acModal('modal1')">Detaylar</button>
+      <h3>Web Tasarımı</h3>
+      <p>Mobil uyumlu ve modern web siteleri tasarlıyorum.</p>
+    </div>
+   <button class="detay-btn" onclick="acModal('modal1')">Detaylar</button>
+      <h3>Frontend Geliştirme</h3>
+      <p>HTML, CSS ve JavaScript ile etkileşimli arayüzler kodluyorum.</p>
+    </div>
+   <button class="detay-btn" onclick="acModal('modal1')">Detaylar</button>
+      <h3>SEO Optimizasyonu</h3>
+      <p>Web sitenizin arama motorlarında üst sıralara çıkmasını sağlıyorum.</p>
+    </div>
+  </div>
+  <button class="detay-btn" onclick="acModal('modal1')">Detaylar</button>
+    <h3>Responsive Tasarım</h3>
+    <p>Tüm cihazlarda mükemmel görünen kullanıcı dostu tasarımlar yapıyorum.</p>
+  </div>
+<!-- Modal 1 -->
+<div id="modal1" class="modal">
+  <div class="modal-icerik">
+    <span class="kapat" onclick="kapatModal('modal1')">&times;</span>
+    <h3>Web Tasarımı</h3>
+    <p>Mobil uyumlu, modern ve kullanıcı dostu web siteleri tasarlıyorum. Renk uyumu, yazı tipi ve deneyim odaklı yaklaşım ile fark yaratıyorum.</p>
+  </div>
+</div>
+
+<!-- Modal 2 -->
+<div id="modal2" class="modal">
+  <div class="modal-icerik">
+    <span class="kapat" onclick="kapatModal('modal2')">&times;</span>
+    <h3>Frontend Geliştirme</h3>
+    <p>HTML, CSS ve JavaScript ile modern ve etkileşimli kullanıcı arayüzleri kodluyorum.</p>
+  </div>
+</div>
+
+<!-- Modal 3 -->
+<div id="modal3" class="modal">
+  <div class="modal-icerik">
+    <span class="kapat" onclick="kapatModal('modal3')">&times;</span>
+    <h3>SEO Optimizasyonu</h3>
+    <p>Web sitenizi Google’da üst sıralara taşımak için içerik ve teknik optimizasyon sağlıyorum.</p>
+  </div>
+</div>
+
+<!-- Modal 4 -->
+<div id="modal4" class="modal">
+  <div class="modal-icerik">
+    <span class="kapat" onclick="kapatModal('modal4')">&times;</span>
+    <h3>Responsive Tasarım</h3>
+    <p>Tablet, telefon ve bilgisayarlarda mükemmel görünen siteler geliştiriyorum.</p>
+  </div>
+</div>
+
+
